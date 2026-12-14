@@ -1,0 +1,8 @@
+{
+  "name": "Instant Free QR Generator | مولد رموز QR الفوري",
+  "description": "أداة مجانية وسريعة 100% لتحويل أي رابط إلكتروني إلى رمز استجابة سريعة QR Code عالي الجودة مع التخصيص الكامل والتصدير بصيغتي PNG و SVG وسجل محلي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
